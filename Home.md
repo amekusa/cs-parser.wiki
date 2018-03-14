@@ -1,2 +1,2 @@
 # 📚 Documentations
-https://amekusa.github.io/cs-parser/1.1.0/
+https://amekusa.github.io/cs-parser/1.2.0/
